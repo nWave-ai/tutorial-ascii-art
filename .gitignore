@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mutmut-cache/
+docs/feature/
+docs/evolution/
+.nwave/
+.develop-progress.json
