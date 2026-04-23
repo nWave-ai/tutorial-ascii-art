@@ -1,6 +1,6 @@
 # ASCII Art Converter — nWave Tutorial
 
-Starter project for the [Your First Delivery](https://github.com/nwave-ai/nwave/blob/main/docs/guides/tutorial-first-delivery.md) tutorial.
+Starter project for the [Your First Delivery](https://github.com/nwave-ai/nwave/blob/main/docs/guides/tutorial-first-delivery) tutorial.
 
 3 failing acceptance tests. Empty implementation. Your job: run `/nw:deliver` and watch nWave build it.
 
